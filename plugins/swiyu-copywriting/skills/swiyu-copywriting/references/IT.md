@@ -2,6 +2,7 @@
 
 Open this file when writing or correcting Italian. The rules follow the *Istruzioni per la redazione dei testi ufficiali in italiano* and the guide *Linguaggio inclusivo di genere*.
 - Quotation marks are settled in `SKILL.md` (MEC-05) and not repeated here.
+- Formal address is settled here (ITA-07), not in `SKILL.md`.
 
 ---
 
@@ -39,9 +40,15 @@ Short labels use steps 1, 2 and 6. Running text can reach 4 and 5.
 |---|---|---|
 | Issuer | *Emesso da* | *l'emittente* |
 | Verifier | *Verificato da* | *il verificatore* |
-| Holder / user | *Titolare*; otherwise name the action (step 1) | *chi è titolare di …*; *la persona titolare*; *Lei* where the reader is meant |
+| Holder / user | *Titolare*; otherwise name the action (step 1) | *chi è titolare di …*; *la persona titolare*; *lei* where the reader is meant (ITA-07) |
 
 - Where the glossary gives a different term, the glossary wins and the difference is flagged.
 - *Emittente* and *titolare* are epicene and resolve at step 2.
 - *Verificatore* names an organisation, not a person, so the ladder does not apply to it. It is masculine because the noun is; do not "balance" it with *verificatrice*.
 - *Utente* is epicene and serves for users in general: *chi utilizza …*, *l'utente*.
+
+---
+
+## 3 Address
+
+**ITA-07 Formal address in the third person, all lowercase.** Address the reader as *lei*. Pronouns and possessives that refer to the reader are never capitalised, including in the middle of a sentence: *il suo documento*, *la sua e-ID*, *la contattiamo*, *le inviamo*, *può verificare lei stessa*. Not *il Suo documento*, *La contattiamo*, *Le inviamo*. Capitalise only at the start of a sentence.
