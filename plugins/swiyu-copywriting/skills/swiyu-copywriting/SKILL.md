@@ -175,7 +175,7 @@ in a fact check, each item names the source that settled the claim or says it is
 **AUD-01 Identify the audience before applying any audience rule.** If the user chose no audience (OPS-01), no audience rule applies except AUD-02; write for a general reader, and the `[DEV]` exemption in WRD-02 does not apply either.
 
 **AUD-02 Address formally, write informally.**
-- `[DE]` *Sie* · `[FR]` *vous* · `[IT]` *Lei* · `[EN]` *you*
+- `[DE]` *Sie* · `[FR]` *vous* · `[IT]` *lei* · `[EN]` *you*
 - Formal address does not mean bureaucratic phrasing.
 
 **AUD-03 `[PRIV]` gets no technical explanation.**

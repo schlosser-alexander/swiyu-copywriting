@@ -39,7 +39,7 @@ Short labels use steps 1, 2 and 6. Running text can reach 4 and 5.
 |---|---|---|
 | Issuer | *Emesso da* | *l'emittente* |
 | Verifier | *Verificato da* | *il verificatore* |
-| Holder / user | *Titolare*; otherwise name the action (step 1) | *chi è titolare di …*; *la persona titolare*; *Lei* where the reader is meant |
+| Holder / user | *Titolare*; otherwise name the action (step 1) | *chi è titolare di …*; *la persona titolare*; *lei* where the reader is meant |
 
 - Where the glossary gives a different term, the glossary wins and the difference is flagged.
 - *Emittente* and *titolare* are epicene and resolve at step 2.
